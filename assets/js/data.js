@@ -1,5 +1,5 @@
 // All topic content for the subpoint pages: titles and captions in English (en), Hindi (hi) and Gujarati (gj).
-// Images live in assets/images/<folder>/. Pages are built from this file by topic.js.
+// Each slide plays assets/videos/<folder>/<image name>.mp4 (image: "3.png" -> 3.mp4). Pages are built from this file by topic.js.
 // Hindi and Gujarati text was written by Claude: have a native speaker review it.
 
 window.PATIENCE_DATA = {

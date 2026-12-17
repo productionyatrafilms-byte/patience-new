@@ -74,11 +74,11 @@
     line-height: 0;
 }
 
-.photo-spacer {
-    width: 100%;
-    height: auto;
+/* the frame keeps the 863 x 622 proportion of the videos */
+.photo-frame::before {
+    content: "";
     display: block;
-    visibility: hidden;
+    padding-top: 72.0742%;
 }
 
 .photo-slider {
@@ -90,10 +90,19 @@
     border-radius: 3.8542vw;
 }
 
+.photo-slider .swiper-slide {
+    position: relative;
+}
+
+/* the video fills the whole box, cropped to fit (no black bars) */
 .photo-image {
+    position: absolute;
+    left: 0;
+    top: 0;
     width: 100%;
-    height: auto;
+    height: 100%;
     display: block;
+    object-fit: cover;
 }
 
 .photo-border {
@@ -179,12 +188,18 @@
     transform: scale(1.06);
 }
 
+/* previous on the left of the video box, next on the right */
+.nav-up,
+.nav-down {
+    top: 42.2%;
+}
+
 .nav-up {
-    top: 36.6667%;
+    left: 20.4%;
 }
 
 .nav-down {
-    top: 54.0741%;
+    left: 74%;
 }
 
 .nav-btn.is-disabled {
@@ -196,6 +211,11 @@
     width: 100%;
     height: auto;
     display: block;
+}
+
+/* the up / down chevrons are turned to point left / right */
+.nav-btn-image {
+    transform: rotate(-90deg);
 }
 
 /* ---------- Topic rail: circle on top, pill slides out from behind it ---------- */

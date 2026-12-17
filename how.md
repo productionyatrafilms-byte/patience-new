@@ -11,7 +11,7 @@ Base template: `basic-template.html` — same shell as `define.html`
 ## Topic
 
 Topic **5** — "How to be patient?"
-Images: `assets/images/5/1…4` (4 slides, 863x622)
+Videos: `assets/videos/5/1…4` (4 slides, 863x622)
 All titles, captions, image names and Hindi / Gujarati text: `assets/js/data.js` (topic id 5).
 
 ## Navigation

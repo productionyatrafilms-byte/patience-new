@@ -11,7 +11,7 @@ Base template: `basic-template.html` — same shell as `define.html`
 ## Topic
 
 Topic **4** — "Why do we get impatient?"
-Images: `assets/images/4/1…7` (7 slides, 863x622)
+Videos: `assets/videos/4/1…7` (7 slides, 863x622)
 All titles, captions, image names and Hindi / Gujarati text: `assets/js/data.js` (topic id 4).
 
 ## Navigation

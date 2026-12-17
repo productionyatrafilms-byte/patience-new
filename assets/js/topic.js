@@ -17,7 +17,7 @@
     }
 
     function buildPage() {
-        var imageFolder = "./assets/images/" + topic.folder + "/";
+        var videoFolder = "./assets/videos/" + topic.folder + "/";
 
         document.title = "Patience - " + topic.title.en;
         addLanguageSpans(document.getElementById("topicTitle"), topic.title);
@@ -25,21 +25,20 @@
         var photoWrapper = document.getElementById("photoSlides");
         var captionWrapper = document.getElementById("captionSlides");
 
-        document.getElementById("photoSpacer").src = imageFolder + topic.slides[0].image;
-
         topic.slides.forEach(function (slide, index) {
             var photoSlide = document.createElement("div");
             photoSlide.className = "swiper-slide";
-            var image = document.createElement("img");
-            image.className = "photo-image";
-            image.width = 863;
-            image.height = 622;
-            image.src = imageFolder + slide.image;
-            image.alt = slide.alt || "";
-            if (index > 0) {
-                image.loading = "lazy";
-            }
-            photoSlide.appendChild(image);
+            // each slide plays the video that has the same number as its image (1.png -> 1.mp4)
+            var video = document.createElement("video");
+            video.className = "photo-image";
+            video.src = videoFolder + slide.image.replace(/\.[^.]+$/, ".mp4");
+            video.muted = true;
+            video.loop = true;
+            video.setAttribute("muted", "");
+            video.setAttribute("playsinline", "");
+            video.preload = index === 0 ? "auto" : "none";
+            video.setAttribute("aria-label", slide.alt || "");
+            photoSlide.appendChild(video);
             photoWrapper.appendChild(photoSlide);
 
             var captionSlide = document.createElement("div");
@@ -93,7 +92,7 @@
         });
 
         var photoSlider = new Swiper(".photo-slider", {
-            direction: "vertical",
+            direction: "horizontal",
             speed: 600,
             grabCursor: true,
             resistance: true,
@@ -129,11 +128,31 @@
             photoSlider.slideNext();
         });
 
+        // only the video on screen plays
+        var photoVideos = document.querySelectorAll(".photo-slider video");
+
+        function playActiveVideo() {
+            photoVideos.forEach(function (video, index) {
+                if (index === photoSlider.activeIndex) {
+                    video.preload = "auto";
+                    var playing = video.play();
+                    if (playing && playing.catch) {
+                        playing.catch(function () {});
+                    }
+                } else {
+                    video.pause();
+                    video.preload = "none";
+                }
+            });
+        }
+
         photoSlider.on("slideChange", function () {
             playSound(swiperAudio);
             updateArrows();
+            playActiveVideo();
         });
         updateArrows();
+        playActiveVideo();
     }
 
     // Touch screens have no hover: the first tap opens the pill, the second tap follows the link.

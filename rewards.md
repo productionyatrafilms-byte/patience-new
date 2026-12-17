@@ -11,7 +11,7 @@ Base template: `basic-template.html` — same shell as `define.html`
 ## Topic
 
 Topic **3** — "What are the rewards of being patient?"
-Images: `assets/images/3/1…9` (9 slides, 863x622)
+Videos: `assets/videos/3/1…9` (9 slides, 863x622)
 All titles, captions, image names and Hindi / Gujarati text: `assets/js/data.js` (topic id 3).
 
 ## Navigation
