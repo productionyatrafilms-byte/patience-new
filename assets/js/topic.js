@@ -22,6 +22,11 @@
         document.title = "Patience - " + topic.title.en;
         addLanguageSpans(document.getElementById("topicTitle"), topic.title);
 
+        // pagination dots sit inside the video frame
+        var pagination = document.createElement("div");
+        pagination.className = "swiper-pagination photo-pagination";
+        document.querySelector(".photo-frame").appendChild(pagination);
+
         var photoWrapper = document.getElementById("photoSlides");
         var captionWrapper = document.getElementById("captionSlides");
 
@@ -97,6 +102,18 @@
             grabCursor: true,
             resistance: true,
             resistanceRatio: 0.85,
+            // one dot per slide, five to a row (the rest continue on the next row)
+            pagination: {
+                el: ".photo-pagination",
+                type: "custom",
+                renderCustom: function (swiper, current, total) {
+                    var dots = "";
+                    for (var i = 0; i < total; i++) {
+                        dots += '<span class="photo-dot' + (i === current - 1 ? " is-active" : "") + '" data-index="' + i + '"></span>';
+                    }
+                    return dots;
+                }
+            },
             keyboard: {
                 enabled: true,
                 onlyInViewport: true
@@ -126,6 +143,13 @@
 
         downButton.addEventListener("click", function () {
             photoSlider.slideNext();
+        });
+
+        document.querySelector(".photo-pagination").addEventListener("click", function (event) {
+            var dot = event.target.closest(".photo-dot");
+            if (dot) {
+                photoSlider.slideTo(parseInt(dot.getAttribute("data-index"), 10));
+            }
         });
 
         // only the video on screen plays

@@ -105,6 +105,40 @@
     object-fit: cover;
 }
 
+/* pagination dots inside the video frame: five to a row, then the next row */
+.photo-pagination {
+    position: absolute;
+    left: 50%;
+    bottom: 3%;
+    z-index: 3;
+    width: 8.5vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    line-height: 0;
+    transform: translateX(-50%);
+}
+
+.photo-dot {
+    display: block;
+    width: 0.9vw;
+    height: 0.9vw;
+    margin: 0.25vw 0.4vw;
+    border-radius: 0.45vw;
+    background: #ffffff;
+    opacity: 0.6;
+    box-shadow: 0 0.1vw 0.3vw rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.photo-dot.is-active {
+    background: var(--photo-border);
+    opacity: 1;
+}
+
 .photo-border {
     position: absolute;
     left: 0;
