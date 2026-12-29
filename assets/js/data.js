@@ -33,7 +33,7 @@ window.PATIENCE_DATA = {
         {
           image: "1.jpg",
           caption: {
-            en: "Patience is not how much we wait but our ability to keep a good attitude while waiting .",
+            en: "Patience is not about how long we wait, but about our ability to maintain a good attitude while waiting.",
             hi: "धैर्य यह नहीं है कि हम कितना इंतजार करते हैं, बल्कि इंतजार के दौरान अच्छा रवैया बनाए रखने की हमारी क्षमता है।",
             gj: "ધૈર્ય એ નથી કે આપણે કેટલી રાહ જોઈએ છીએ પરંતુ રાહ જોતી વખતે સારું વલણ રાખવાની આપણી ક્ષમતા છે",
           },
@@ -41,17 +41,17 @@ window.PATIENCE_DATA = {
         {
           image: "2.jpg",
           caption: {
-            en: "Patience is the quality of being able to stay calm & not get frustrated while we wait",
+            en: "Patience is the quality of staying calm and not getting frustrated while we wait.",
             hi: "धैर्य शांत रहने और प्रतीक्षा करते समय निराश न होने का गुण है।",
-            gj: "ધૈર્ય એ રાહ જોતી વખતે શાંત રહેવાની અને નિરાશ ન થવાની આપણી ક્ષમતા છે",
+            gj: "ધૈર્ય એ રાહ જોતી વખતે શાંત રહેવાની અને નિરાશ ન થવાની ક્ષમતા છે",
           },
         },
         {
           image: "3.jpg",
           caption: {
-            en: "Patience is when you are about to get mad but you choose to understand",
-            hi: "धैर्य तब होता है, जब आप क्रोधित होने वाले होते हैं, लेकिन आप समझना को चुनते हैं।",
-            gj: "ધીરજ એ છે જ્યારે તમે ગુસ્સે થવાના છો, પરંતુ તમે સમજણ પસંદ કરો છો.",
+            en: "Patience is when you are about to get angry, but you choose to understand.",
+            hi: "धैर्य तब होता है, जब आप क्रोधित होने वाले होते हैं, लेकिन समझने का विकल्प चुनते हैं।",
+            gj: "ધૈર્ય ત્યારે હોય છે, જ્યારે તમને ગુસ્સો આવવાનો હોય, પરંતુ તમે સમજવાનો વિકલ્પ પસંદ કરો છો.",
           },
         },
       ],
@@ -68,8 +68,8 @@ window.PATIENCE_DATA = {
       },
       card: {
         en: "When do\nwe get\nimpatient?",
-        hi: "हम अधीर\nकब\nहोते हैं?",
-        gj: "ક્યારે\nઅધીરા\nથઈએ?",
+        hi: "हम कब\nअधीर\nहो जाते हैं?",
+        gj: "આપણે ક્યારે\nઅધીરા\nથઈ જઈએ છીએ?",
       },
       slides: [
         {
@@ -109,7 +109,7 @@ window.PATIENCE_DATA = {
           caption: {
             en: "When we fail at our task more often",
             hi: "जब हम अपने कार्य में अक्सर असफल हो जाते हैं।",
-            gj: "જ્યારે આપણે કોઈ કામમાં વધુ વખત નિષ્ફળ થઈએ છે",
+            gj: "જ્યારે આપણે કોઈ કામમાં વધુ વખત નિષ્ફળ થઈએ છીએ.",
           },
         },
         {
@@ -132,16 +132,16 @@ window.PATIENCE_DATA = {
           image: "8.png",
           caption: {
             en: "When there is heavy traffic & our car moves slowly",
-            hi: "जब भारी ट्रैफिक हो और हमारी कार धीरे-धीरे रेंगने को विवश हो।",
-            gj: "જ્યારે ભારે ટ્રાફિક હોય અને આપણી કાર ધીરે ધીરે ચાલે છે",
+            hi: "जब भारी ट्रैफिक हो और हमारी कार धीरे-धीरे चलती हो।",
+            gj: "જ્યારે ભારે ટ્રાફિક હોય અને આપણી કાર ધીમે - ધીમે ચાલે.",
           },
         },
         {
           image: "9.png",
           caption: {
-            en: "While counting Mala, performing Samayik, Chaudas Pratikraman",
-            hi: "माला जपते समय, सामायिक, या चौदस प्रतिक्रमण करते समय",
-            gj: "માળા ગણતી વખતે, સામાયિક કરતી વખતે, ચૌદસ નું પ્રતિક્રમણ કરતી વખતે",
+            en: "While counting a Mala, performing Samayik or doing Chaudas Pratikraman",
+            hi: "माला फेरते समय, सामायिक करते समय या चौदस का प्रतिक्रमण करते समय।",
+            gj: "માળા ગણતી વખતે, સામાયિક કરતી વખતે, ચૌદસનું પ્રતિક્રમણ કરતી વખતે",
           },
         },
         {
@@ -161,19 +161,19 @@ window.PATIENCE_DATA = {
       folder: "3",
       title: {
         en: "What are the rewards of being patient?",
-        hi: "धैर्य रखने का प्रतिफल क्या है?",
+        hi: "धैर्य रखने के क्या लाभ हैं?",
         gj: "ધૈર્ય રાખવાથી શું લાભ થાય છે?",
       },
       card: {
         en: "What are\nthe rewards\nof being\npatient?",
-        hi: "धैर्य रखने\nके क्या\nफायदे\nहैं?",
-        gj: "ધીરજના\nશું\nફાયદા\nછે?",
+        hi: "धैर्य रखने\nके क्या\nलाभ\nहैं?",
+        gj: "ધીરજના\nશું\nલાભ\nથાય\nછે?",
       },
       slides: [
         {
           image: "1.png",
           caption: {
-            en: "Patience improves our ability to accept setbacks",
+            en: "Patience improves our ability to accept setbacks in life.",
             hi: "धैर्य जीवन में असफलताओं को स्वीकार करने की हमारी क्षमता में सुधार करता है।",
             gj: "ધૈર્ય આપણા જીવનમાં આવતી સમસ્યાઓ સ્વીકારવાની આપણી ક્ષમતા સુધારે છે",
           },
@@ -213,9 +213,9 @@ window.PATIENCE_DATA = {
         {
           image: "6.png",
           caption: {
-            en: "One who is patient can accomplish whatever he wants",
-            hi: "जो धैर्यवान होते है, वह जो चाहे हासिल कर सकते है",
-            gj: "જે વ્યક્તિ ધીરજ રાખે છે તે તેની કોઈપણ ઈચ્છા પૂર્ણ કરી શકે છે",
+            en: "A patient person can accomplish whatever they want",
+            hi: "जो धैर्यवान होता है, वह जो चाहे हासिल कर सकता है।",
+            gj: "જે વ્યક્તિ ધીરજ રાખે છે તે પોતાની કોઈપણ ઇચ્છા પૂરી કરી શકે છે.",
           },
         },
         {
@@ -231,7 +231,7 @@ window.PATIENCE_DATA = {
           caption: {
             en: "Patience is bitter but its fruits are sweet",
             hi: "धैर्य कड़वा होता है, लेकिन उसका फल मीठा होता है।",
-            gj: "ધીરજ કડવું હોય છે પણ તેના ફળ મીઠા હોય છે",
+            gj: "ધૈર્ય કડવું હોય છે, પરંતુ તેનું ફળ મીઠું હોય છે.",
           },
         },
         {
@@ -256,8 +256,8 @@ window.PATIENCE_DATA = {
       },
       card: {
         en: "Why do\nwe get\nimpatient?",
-        hi: "हम अधीर\nक्यों\nहोते हैं?",
-        gj: "કેમ\nઅધીરા\nથઈએ?",
+        hi: "हम अधीर\nक्यों\nहो जाते हैं?",
+        gj: "આપણે\nશા માટે \nઅધીરા\nથઈએ છીએ?",
       },
       slides: [
         {
@@ -265,14 +265,14 @@ window.PATIENCE_DATA = {
           caption: {
             en: "Too much screen time (use of gadgets) has reduced our attention span",
             hi: "बहुत अधिक स्क्रीन टाइम (गैजेट्स के उपयोग) ने हमारी एकाग्रता को कम कर दिया है।",
-            gj: "ખૂબ વધારે સ્ક્રીન ટાઈમ (ગેજેટ્સનો ઉપયોગ)થી આપણે આપણું ધ્યાન કેન્દ્રિત નથી કરી શકતા",
+            gj: "ખૂબ વધારે સ્ક્રીન ટાઈમ (ગેજેટ્સનો ઉપયોગ)ને કારણે આપણી ધ્યાન કેન્દ્રિત કરવાની ક્ષમતા ઘટી ગઈ છે.",
           },
         },
         {
           image: "2.png",
           caption: {
             en: "We have become short tempered and restless",
-            hi: "हम क्रोधित और बेचैन हो गये हैं",
+            hi: "हम क्रोधित और बेचैन हो गए हैं",
             gj: "આપણે તરત જ ક્રોધિત અને બેચેન થઈ જઈએ છીએ",
           },
         },
@@ -289,7 +289,7 @@ window.PATIENCE_DATA = {
           caption: {
             en: "We have become intolerant to anything against our mind",
             hi: "हम अपने मन मुताबिक न होने वाली किसी भी चीज़ के प्रति असहिष्णु हो गए हैं।",
-            gj: "જો આપણી ઈચ્છા મુજબ કંઈ ન થાય તો આપણે તે સહન કરી શકતા નથી",
+            gj: "જો આપણી ઇચ્છા મુજબ કંઈ ન થાય તો આપણે તે સહન કરી શકતા નથી",
           },
         },
         {
@@ -297,7 +297,7 @@ window.PATIENCE_DATA = {
           caption: {
             en: "We have lost habit of doing monotonous work so we want to do something new every time",
             hi: "हमारी नीरस काम करने की आदत छूट गई है, इसलिए हम हर बार कुछ नया करना चाहते हैं।",
-            gj: "આપણે એકતાર કામ કરવાની આદત છોડી દીધી છે તેથી આપણે દર વખતે કંઈક નવું કરવા માંગીએ છીએ",
+            gj: "આપણે એકધારું કામ કરવાની આદત છોડી દીધી છે, તેથી આપણે દર વખતે કંઈક નવું કરવા માંગીએ છીએ",
           },
         },
         {
@@ -305,7 +305,7 @@ window.PATIENCE_DATA = {
           caption: {
             en: "Limited physical interaction has reduced our habit of waiting",
             hi: "सीमित शारीरिक संपर्क ने हमारी प्रतीक्षा करने की आदत को कम कर दिया है।",
-            gj: "આપણે સમાજના લોકો સાથે બહુ વાતચીત ન કરતા હોવાથી આપણી રાહ જોવાની આદત છૂટી ગઈ છે",
+            gj: "મર્યાદિત શારીરિક સંપર્કને કારણે આપણી રાહ જોવાની આદત ઘટી ગઈ છે.",
           },
         },
         {
@@ -313,7 +313,7 @@ window.PATIENCE_DATA = {
           caption: {
             en: "We have reduced playing outside.",
             hi: "हमने बाहर खेलना कम कर दिया है।",
-            gj: "આઉટડોર રમતો રમતા નથી",
+            gj: "આપણે બહાર રમવાનું ઓછું કરી દીધું છે.",
           },
         },
       ],
@@ -330,15 +330,15 @@ window.PATIENCE_DATA = {
       },
       card: {
         en: "How to be\npatient?",
-        hi: "धैर्यवान\nकैसे बनें?",
-        gj: "ધીરજવાન\nકેમ બનવું?",
+        hi: "धैर्य\nकैसे रखें?",
+        gj: "આપણે કેવી રીતે\nધૈર્યવાન બનવું જોઈએ?",
       },
       slides: [
         {
           image: "1.png",
           caption: {
             en: "Patience with family is love",
-            hi: "परिवार के साथ धैर्य वह प्रेम है।",
+            hi: "परिवार के साथ धैर्य रखना ही प्रेम है।",
             gj: "પરિવાર સાથે ધીરજ રાખવી એ પ્રેમ છે",
           },
         },
@@ -346,7 +346,7 @@ window.PATIENCE_DATA = {
           image: "2.png",
           caption: {
             en: "Patience with others is respect",
-            hi: "दूसरों के प्रति धैर्य वह सम्मान है।",
+            hi: "दूसरों के प्रति धैर्य रखना ही सम्मान है।",
             gj: "બીજાઓ સાથે ધીરજ રાખવી એ આદર છે",
           },
         },
@@ -354,7 +354,7 @@ window.PATIENCE_DATA = {
           image: "3.png",
           caption: {
             en: "Patience with self is confidence",
-            hi: "स्वयं के प्रति धैर्य वह आत्मविश्वास है।",
+            hi: "स्वयं के प्रति धैर्य रखना ही आत्मविश्वास है।",
             gj: "પોતા સાથે ધીરજ રાખવી એ આત્મવિશ્વાસ છે",
           },
         },
@@ -362,7 +362,7 @@ window.PATIENCE_DATA = {
           image: "4.png",
           caption: {
             en: "Patience with God is faith",
-            hi: "ईश्वर के प्रति धैर्य वह विश्वास है।",
+            hi: "ईश्वर के प्रति धैर्य रखना ही विश्वास है।",
             gj: "ભગવાન સાથે ધીરજ રાખવી એ વિશ્વાસ છે",
           },
         },
