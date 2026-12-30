@@ -60,6 +60,11 @@
             addLanguageSpans(arrowLabel, data.common.pranamTitle);
         }
 
+        var watchLabel = document.getElementById("watchLabel");
+        if (watchLabel) {
+            addLanguageSpans(watchLabel, data.common.watchVideo);
+        }
+
         var rail = document.getElementById("topicRail");
         data.topics.forEach(function (item) {
             var link = document.createElement("a");
@@ -177,6 +182,10 @@
         });
         updateArrows();
         playActiveVideo();
+
+        if (window.bindWatchVideo) {
+            bindWatchVideo(photoSlider);
+        }
     }
 
     // Touch screens have no hover: the first tap opens the pill, the second tap follows the link.

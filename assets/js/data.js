@@ -8,6 +8,7 @@ window.PATIENCE_DATA = {
     patience: { en: "PATIENCE", hi: "धैर्य", gj: "ધૈર્ય" },
     pranamTitle: { en: "Pranam", hi: "प्रणाम", gj: "પ્રણામ" },
     pranamHome: { en: "HOME", hi: "होम", gj: "હોમ" },
+    watchVideo: { en: "Watch Video", hi: "वीडियो देखें", gj: "વીડિયો જુઓ" },
     loading: {
       en: "Loading....",
       hi: "Loading....",

@@ -1,0 +1,106 @@
+/* ---------- WATCH VIDEO button ---------- */
+
+.watch-btn {
+    position: absolute;
+    left: 81%;
+    top: 81.8%;
+    width: 14%;
+    z-index: 5;
+    padding: 0;
+    border: 0;
+    background: none;
+    line-height: 0;
+    cursor: pointer;
+    transition: opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1), scale 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.watch-btn:hover,
+.watch-btn:focus-visible {
+    scale: 1.06;
+}
+
+.watch-btn.is-off {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.watch-btn img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* centred in the pill to the right of the play icon */
+.watch-label {
+    position: absolute;
+    left: 31%;
+    top: 50%;
+    width: 63%;
+    transform: translateY(-50%);
+    text-align: center;
+    font-family: "Baloo 2", sans-serif;
+    font-weight: 600;
+    font-size: 1.1vw;
+    line-height: 1.4vw;
+    color: #fff;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* ---------- Pop-up player ---------- */
+
+.video-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.78);
+}
+
+.video-modal.is-open {
+    display: flex;
+}
+
+.video-modal-box {
+    position: relative;
+    width: 62%;
+    line-height: 0;
+}
+
+.video-modal-player {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0.8vw;
+    background: #000;
+}
+
+.video-modal-close {
+    position: absolute;
+    top: -2.2vw;
+    right: -4.4vw;
+    width: 3.2813vw;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: #000;
+    font-size: 1.6vw;
+    line-height: 3.2813vw;
+    cursor: pointer;
+}
+
+/* Hindi and Gujarati use the project's own fonts */
+.watch-label .hindi {
+    font-family: "ITF Devanagari", sans-serif;
+}
+
+.watch-label .gujrati {
+    font-family: "Noto Sans Gujarati", sans-serif;
+}
