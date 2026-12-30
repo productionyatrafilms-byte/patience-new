@@ -167,7 +167,7 @@ window.PATIENCE_DATA = {
       card: {
         en: "What are\nthe rewards\nof being\npatient?",
         hi: "धैर्य रखने\nके क्या\nलाभ\nहैं?",
-        gj: "ધીરજના\nશું\nલાભ\nથાય\nછે?",
+        gj: "ધૈર્ય\nરાખવાથી\nશું લાભ\nથાય છે?",
       },
       slides: [
         {
@@ -296,7 +296,7 @@ window.PATIENCE_DATA = {
           image: "5.png",
           caption: {
             en: "We have lost habit of doing monotonous work so we want to do something new every time",
-            hi: "हमारी नीरस काम करने की आदत छूट गई है, इसलिए हम हर बार कुछ नया करना चाहते हैं।",
+            hi: "हमारी एक जैसा काम करने की आदत छूट गई है, इसलिए हम हर बार कुछ नया करना चाहते हैं।",
             gj: "આપણે એકધારું કામ કરવાની આદત છોડી દીધી છે, તેથી આપણે દર વખતે કંઈક નવું કરવા માંગીએ છીએ",
           },
         },
